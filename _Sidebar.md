@@ -1,6 +1,4 @@
 * [Home](https://github.com/milgner/keedrop/wiki)
-
-Adapters
-
-* [pastevin.com](https://github.com/milgner/keedrop/wiki/pastebin-adapter)
-* [jsonbin.io](https://github.com/milgner/keedrop/wiki/jsonbin.io-adapter)
+* [Adapters](https://github.com/milgner/keedrop/wiki/adapters)
+  * [pastebin.com](https://github.com/milgner/keedrop/wiki/pastebin-adapter)
+  * [jsonbin.io](https://github.com/milgner/keedrop/wiki/jsonbin.io-adapter)
